@@ -6,9 +6,9 @@ import { User, Heart, FileText, Upload, CheckCircle2, Share2, Download, ChevronR
 // CONFIGURAÇÃO DO PERÍODO DE INSCRIÇÕES (ALTERE AQUI PARA REABRIR)
 // =========================================================================
 const CONFIG_INSCRICOES = {
-  // Fica aberto até o último segundo do dia 20/11/2026. A partir de 21/11/2026 00:00:00 bloqueia.
-  dataFim: '2026-12-01T23:59:59',
-  mensagemPeriodoEncerrado: 'O período de inscrições para o Seletivo 2027 encerrou-se em 01/12/2026.',
+  // Fica aberto até o último segundo do dia 30/12/2026. A partir de 31/12/2026 00:00:00 bloqueia.
+  dataFim: '2026-12-30T23:59:59',
+  mensagemPeriodoEncerrado: 'O período de inscrições para o Seletivo 2027 encerrou-se em 30/12/2026.',
   // Mude para true caso queira reabrir imediatamente sem mexer na data
   forcarAbertura: false,
 };
