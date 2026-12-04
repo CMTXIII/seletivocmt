@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 export const api = axios.create({
-  baseURL: 'https://seletivo-cmt-production.up.railway.app',
+  baseURL: 'https://gille3470.c35.integrator.host',
 });
 
 export interface Usuario {

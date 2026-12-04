@@ -1,4 +1,3 @@
-import axios from 'axios';
 import { useState } from 'react';
 import { FormInscricao } from './components/FormInscricao';
 import { Login } from './components/Login';
@@ -19,7 +18,6 @@ export function App() {
   };
 
   const handleLogout = () => {
-    delete axios.defaults.headers.common.Authorization;
     setUser(null);
     setRoute('form');
     // Mantém o caminho base correto do GitHub Pages ao sair

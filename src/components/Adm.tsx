@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Search, Printer, Edit, Trash2, LogOut, FileText, Image as ImageIcon, Download } from 'lucide-react';
 
-const API_URL = 'https://seletivo-cmt-production.up.railway.app';
+const API_URL = 'https://gille3470.c35.integrator.host';
 
 interface AlunoMatricula {
   id: number;
@@ -231,7 +231,7 @@ export const Adm: React.FC<AdmProps> = ({ onLogout }) => {
   const handleDownloadFile = async (fileName: string, defaultName: string) => {
     try {
       const fileUrl = `${API_URL}/uploads/${fileName}`;
-      const response = await fetch(fileUrl, { headers: { Authorization: String(axios.defaults.headers.common.Authorization ?? '') } });
+      const response = await fetch(fileUrl);
       
       if (!response.ok) {
         throw new Error('Arquivo não encontrado no servidor.');
