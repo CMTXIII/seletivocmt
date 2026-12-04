@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import axios from 'axios';
 import { Lock, User, LogIn } from 'lucide-react';
 
-const API_URL = 'https://gille3470.c35.integrator.host';
+const API_URL = 'https://seletivo-cmt-production.up.railway.app';
 
 interface LoginProps {
   onLoginSuccess: (user: any) => void;
@@ -19,6 +19,7 @@ export const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
 
     try {
       const response = await axios.post(`${API_URL}/login`, { cpf, password });
+      axios.defaults.headers.common.Authorization = `Bearer ${response.data.token}`;
       onLoginSuccess(response.data.user);
     } catch (err: any) {
       alert(err.response?.data?.error || 'Erro ao realizar login. Verifique o CPF e a Senha.');

@@ -13,7 +13,7 @@ const CONFIG_INSCRICOES = {
   forcarAbertura: false,
 };
 
-const API_URL = 'https://gille3470.c35.integrator.host';
+const API_URL = 'https://seletivo-cmt-production.up.railway.app';
 const CHAVE_PIX_OFICIAL = '03990767000101';
 
 const maskCPF = (value: string) => {
