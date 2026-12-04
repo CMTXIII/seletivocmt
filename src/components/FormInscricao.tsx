@@ -12,7 +12,6 @@ const CONFIG_INSCRICOES = {
   // Mude para true caso queira reabrir imediatamente sem mexer na data
   forcarAbertura: false,
 };
-
 const API_URL = 'https://seletivo-cmt-production.up.railway.app';
 const CHAVE_PIX_OFICIAL = '03990767000101';
 
